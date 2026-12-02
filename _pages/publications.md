@@ -9,7 +9,7 @@ author_profile: true
 
 | --------------------------- | ------------ |
 | ![txt](/images/thumbnails/2611.12548.jpg) | 1. C. Li, A. R. Kaczmarek, **O. Lesser**, M. W. Olszewski, and K. C. Nowack<br/>_Direct imaging of vortex lattices across fractional fillings in two-dimensional Josephson junction arrays_<br/>[arXiv:2611.12548 (2026)](https://arxiv.org/abs/2611.12548) |
-| ![txt](/images/thumbnails/2606.21652.jpg) | 2. **O. Lesser** and C.-M. Jian<br/>_Trial wavefunction for fractional quantum spin Hall insulators_<br/>[arXiv:2606.21652 (2026)](https://arxiv.org/abs/2606.21652) |
+| ![txt](/images/thumbnails/2606.21652.jpg) | 2. **O. Lesser** and C.-M. Jian<br/>_Trial wavefunction for fractional quantum spin Hall insulators_<br/>[Phys. Rev. B 114, 285132 (2026)](https://link.aps.org/doi/10.1103/gmh5-wy3c) |
 | ![txt](/images/thumbnails/2606.12520.jpg) | 3. J. Z. Kim\*, **O. Lesser**\*, and D. Chowdhury<br/>_Charting the emergent low-dimensional manifold of quantum materials_<br/>[arXiv:2606.12520 (2026)](https://arxiv.org/abs/2606.12520) |
 | ![txt](/images/thumbnails/2606.11319.jpg) | 4. J. Tahmassebpur, A. Bhuiyan, H. Kim, and **O. Lesser**<br/>_Neural networks become centroid classifiers when trained on heavily corrupted inputs_<br/>[Phys. Rev. Research 8, 043088 (2026)](https://doi.org/10.1103/qkrg-wbbj) |
 | ![txt](/images/thumbnails/2606.10195.jpg) | 5. A. Panigrahi, Y. Liu, **O. Lesser**, K. Mallayya, and E.-A. Kim<br/>_Graphlet Histogram Representation Database of Inorganic Crystals_<br/>[arXiv:2606.10195 (2026)](https://arxiv.org/abs/2606.10195) |
